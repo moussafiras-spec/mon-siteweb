@@ -1,0 +1,309 @@
+@import url('https://fonts.googleapis.com/css2?family=Clicker+Script&family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+:root{
+    --bg-black-900:#f2f2fc;
+    --bg-black-100:#fdf9ff;
+    --bg-black-50:#e8dfec;
+    --text-black-900:#302e4d;
+    --text-black-700:#504e70;
+    --skin-color: #0051ff;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    text-decoration: none;
+}
+
+body{
+    line-height: 1.5;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+}
+
+ul{
+    list-style: none;
+}
+
+::before,
+::after{
+    box-sizing: border-box;
+}
+
+.main-container{
+    display: flex;
+}
+
+.aside{
+    width: 270px;
+    background: var(--bg-black-100);
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100%;
+    border-right: 1px solid var(--bg-black-50);
+    z-index: 10;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.aside .logo{
+    position: absolute;
+    top: 50px;
+    font-size: 60px;
+    text-transform: capitalize;
+}
+
+.aside .logo a{
+    color: var(--text-black-900);
+    font-weight: 700;
+    padding: 15px 20px;
+    font-size: 60px;
+    letter-spacing: 5px;
+    position: relative;
+}
+
+.aside .logo a span{
+    font-family: 'Clicker Script', cursive;
+    font-size: 60px;
+}
+
+.aside .logo a::before{
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-bottom: 5px solid var(--skin-color);
+    border-left: 5px solid var(--skin-color);
+    bottom: 0;
+    left: 0;
+}
+
+.aside .logo a::after{
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-top: 5px solid var(--skin-color);
+    border-right: 5px solid var(--skin-color);
+    top: 0;
+    right: 0;
+}
+
+.aside .nav{
+    margin-top: 100px;
+    width: 100%;
+}
+
+.aside .nav li{
+    margin-bottom: 20px;
+}
+
+.aside .nav li a{
+    font-size: 30px;
+    font-weight: 600;
+    display: block;
+    border-bottom: 1px solid var(--bg-black-50);
+    color: var(--text-black-900);
+    padding: 5px 15px;
+    transition: 0.3s;
+}
+
+.aside .nav li a i{
+    margin-right: 15px;
+    transition: transform 0.3s;
+}
+
+.aside .nav li a.active,
+.aside .nav li a:hover{
+    color: var(--skin-color);
+}
+
+.aside .nav li a:hover i{
+    transform: rotate(20deg) scale(1.2);
+}
+
+
+.main-content{
+    padding-left: 270px;
+    width: 100%;
+}
+
+.section{
+    background-color: var(--bg-black-900);
+    min-height: 100vh;
+    padding:0 30px;
+    left: 270px;
+    opacity: 1;
+    animation: fadeIn 1s ease forwards;
+}
+
+.hidden{
+    display: none;
+}
+
+.container{
+    max-width: 1100px;
+    margin: auto;
+    width: 100%;
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: -15px;
+    margin-right: -15px;
+    position:relative;
+}
+
+.btn{
+    font-size: 30px;
+    padding: 12px 35px;
+    font-weight: 500;
+    background: var(--skin-color);
+    color:white;
+    border-radius: 40px;
+    display: inline-block;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.btn:hover{
+    transform: scale(1.1) translateY(-5px);
+    background: #001f99;
+}
+
+.home-section{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.home-info{
+    flex: 0 0 60%;
+    max-width: 60%;
+    animation: slideInLeft 1s ease forwards;
+}
+
+.home-info .my-profession{
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.home-info .typing{
+    color: var(--skin-color);
+}
+
+.home-info p{
+    color: var(--text-black-700);
+    margin-bottom: 30px;
+}
+
+.home-img{
+    flex: 0 0 40%;
+    max-width: 40%;
+    text-align: center;
+    position: relative;
+    animation: slideInRight 1s ease forwards;
+}
+
+.home-img::after{
+    content: '';
+    position: absolute;
+    height:80px;
+    width:80px;
+    border-bottom: 10px solid var(--skin-color);
+    border-right: 10px solid var(--skin-color);
+    right :-200px;
+    bottom:-10px;
+}
+
+.home-img::before{
+    content: '';
+    position: absolute;
+    height:80px;
+    width:80px;
+    border-top: 10px solid var(--skin-color);
+    border-left: 10px solid var(--skin-color);
+    left: -20px;
+    top:-20px;
+}
+
+.home-img img{
+    margin:auto;
+    height: 400px;
+    width: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+h3.hello{
+    font-size: 40px;
+    margin: 15px 0;
+}
+h3.hello span{
+    font-family:'Clicker Script', cursive;
+    font-size:40px;
+    font-weight:700;
+    color: var(--skin-color);
+}
+h3.my-profession{
+    font-size: 40px;
+    margin: 15px 0;
+}
+.typing{
+    color: var(--skin-color);
+}
+
+@media (max-width: 991px){
+    .aside{
+        left: -270px;
+    }
+    .main-content{
+        padding-left: 0;
+    }
+    .home-info,
+    .home-img{
+        flex: 0 0 100%;
+        max-width: 100%;
+        text-align: center;
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes slideInLeft{
+    from{
+        opacity:0;
+        transform:translateX(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes slideInRight{
+    from{
+        opacity:0;
+        transform:translateX(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+

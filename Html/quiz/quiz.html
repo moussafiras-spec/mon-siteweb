@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Complet</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+<div class="quiz-container">
+    <h2>Quiz Complet</h2>
+    <div id="timer">Temps restant : <span id="time">30</span>s</div>
+    <div class="question" id="question"></div>
+    <div class="answers">
+        <label><input type="checkbox" class="answer" id="a"><span id="label-a"></span></label>
+        <label><input type="checkbox" class="answer" id="b"><span id="label-b"></span></label>
+        <label><input type="checkbox" class="answer" id="c"><span id="label-c"></span></label>
+        <label><input type="checkbox" class="answer" id="d"><span id="label-d"></span></label>
+    </div>
+    <button id="submit-btn">Valider</button>
+</div>
+<script src="quiz.js"></script>
+</body>
+</html>
